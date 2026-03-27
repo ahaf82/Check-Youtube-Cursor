@@ -1,0 +1,10 @@
+# Credentials (Secrets / Tokens)
+credentials/
+
+# Generierte Ausgaben
+output/
+
+# Sonstiges
+*.pickle
+.env
+__pycache__/
